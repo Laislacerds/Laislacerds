@@ -4,7 +4,6 @@
 ## 👩‍💻 Sobre Mim
 - Construo pipelines de dados com **Databricks**, **PySpark**, **Delta Lake** e **Azure Data Factory**, com CI/CD no **Azure DevOps**.
 - **Databricks Certified Data Engineer Associate** (2026).
-- Graduada em Análise e Desenvolvimento de Sistemas, com background em bancos de dados relacionais e modelagem de dados.
 - 🎓 Graduada em **Análise e Desenvolvimento de Sistemas** pela Universidade Católica.
 - 🛠 Experiência com **bancos de dados relacionais**, **modelagem de dados** e **dashboards interativos.**
 - 💡 Apaixonada por resolução de problemas, tecnologia e criação de soluções inteligentes.
