@@ -1,9 +1,11 @@
 <!-- Banner animado -->
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=8F0D87&height=180&section=header&text=Olá,+eu+me+chamo+Laís+Lacerda!&fontSize=30&fontColor=fff&animation=twinkling&fontAlignY=35"/>
+<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=8F0D87&height=180&section=header&text=
+**Engenheira de Dados Sênior** · Databricks · PySpark · Azure!&fontSize=30&fontColor=fff&animation=twinkling&fontAlignY=35"/>
 
 ## 👩‍💻 Sobre Mim
-- 🌱 Atualmente imersa no universo **Python**, suas bibliotecas e ferramentas para **Análise de Dados** e Automação.
-- 🤖 Entusiasta de **Dados**, **Inteligência Artificial** e **Machine Learning.**
+- Construo pipelines de dados com **Databricks**, **PySpark**, **Delta Lake** e **Azure Data Factory**, com CI/CD no **Azure DevOps**.
+- **Databricks Certified Data Engineer Associate** (2026).
+- Graduada em Análise e Desenvolvimento de Sistemas, com background em bancos de dados relacionais e modelagem de dados.
 - 🎓 Graduada em **Análise e Desenvolvimento de Sistemas** pela Universidade Católica.
 - 🛠 Experiência com **bancos de dados relacionais**, **modelagem de dados** e **dashboards interativos.**
 - 💡 Apaixonada por resolução de problemas, tecnologia e criação de soluções inteligentes.
@@ -11,34 +13,21 @@
 - 😄 Pronomes: Ela/Dela.
 
 ---
-
-## 🌐 Conecte-se Comigo
-<div> 
-  <a href="mailto:laislcd@outlook.com">
-   <img src="https://img.shields.io/badge/-Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" target="_blank" alt="Outlook">
-  </a>
-  <a href="https://www.linkedin.com/in/laíslacerda/" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a> 
-</div>
-
----
-
-## 🚀 Skills
+## 🚀 Stack
 <div style="display: inline_block"><br>
-  <img align="center" alt="Python" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="SQL" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg">
-  <img align="center" alt="Pandas" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg">
-  <img align="center" alt="NumPy" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg">
-  <img align="center" alt="Power BI" height="40" width="40" src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg">
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![PySpark](https://img.shields.io/badge/-PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![Databricks](https://img.shields.io/badge/-Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
+![Azure](https://img.shields.io/badge/-Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
 </div>
 
 ---
 
-<div align="center">
-  <img width="55%" align="center" src="https://github-readme-streak-stats.herokuapp.com?user=Laislacerds&theme=radical&mode=weekly" />
-  <img width="40%" align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Laislacerds&show_icons=true&theme=radical&layout=compact" />
-</div>
+## Contato
+[![Outlook](https://img.shields.io/badge/-Outlook-0078D4?style=flat-square&logo=microsoft-outlook&logoColor=white)](mailto:laislcd@outlook.com)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/laíslacerda/)
 
 ---
 
